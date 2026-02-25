@@ -1,0 +1,68 @@
+{
+  "email": "your-email@example.com",
+  "password": "your-password",
+  "nationality": "Morocco",
+  "travel_with_family_member_eu": "No",
+  "place_of_submission": "Morocco",
+  "city_of_submission": "Casablanca",
+  "visa_type": "Short-stay (Schengen ≤90 days)",
+  "main_destination": "Spain",
+  "stay_details": {
+    "travel_in_other_member_states": "No",
+    "planned_date_of_arrival": "DD/MM/YYYY",
+    "planned_date_of_departure": "DD/MM/YYYY",
+    "duration_of_stay": "0",
+    "number_of_entries": "Multiple entries",
+    "number_of_stays": "1"
+  },
+  "passport": {
+    "issuing_authority": "Morocco",
+    "travel_document_type": "Ordinary passport",
+    "travel_document_number": "",
+    "date_of_issue": "DD/MM/YYYY",
+    "expiry_date": "DD/MM/YYYY"
+  },
+  "travel_plan": {
+    "purpose": "Tourism",
+    "main_purpose": "Tourism / Private visit"
+  },
+  "personal_info": {
+    "sex": "Male",
+    "marital_status": "Single",
+    "last_name": "",
+    "first_name": "",
+    "date_of_birth": "DD/MM/YYYY",
+    "place_of_birth": "",
+    "country_of_birth": "Morocco"
+  },
+  "address_info": {
+    "address": "",
+    "city": "",
+    "country": "Morocco",
+    "phone_number": "",
+    "email_address": "your-email@example.com"
+  },
+  "identity_details": {
+    "reside_outside_nationality_country": "No"
+  },
+  "family": {
+    "travel_with_french_national": "No",
+    "travel_with_eu_member": "No"
+  },
+  "job_info": {
+    "current_job": "Employee",
+    "sector": "Other activities",
+    "employer_name": "",
+    "employer_address": "",
+    "employer_city": "",
+    "employer_country": "Morocco",
+    "employer_phone": "",
+    "employer_email": ""
+  },
+  "last_visa": {
+    "received_visa_within_59_months": "No",
+    "digital_fingerprints_taken": "No"
+  },
+  "skip_to_part_two": false,
+  "application_id": ""
+}

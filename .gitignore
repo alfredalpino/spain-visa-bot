@@ -1,0 +1,23 @@
+# Env and secrets
+.env
+*.pkl
+user_data.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Playwright
+playwright-report/
+test-results/
+.blob/
+storage/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
